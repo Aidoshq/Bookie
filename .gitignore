@@ -60,3 +60,9 @@ releases/
 android/key.properties
 releases/
 .DS_Store
+
+# Local and generated files
+.DS_Store
+pet_placeholder_files/
+*.iml
+releases/
